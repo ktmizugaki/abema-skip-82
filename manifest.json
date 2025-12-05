@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "long fast forward button for abema",
+  "version": "1.0.0",
+
+  "description": "Adds a button to do long fast forward to player in abema. This add-on adds a \"+82\" button next to the 10-second fast-forward button in the abema player. Clicking the button fast forward movie by 82 seconds",
+  "author": "teru@ktmizugaki",
+  "homepage_url": "http://ktmizugaki.so.land.to/soft/",
+
+  "content_scripts": [
+    {
+      "matches": ["https://abema.tv/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
